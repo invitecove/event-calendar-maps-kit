@@ -1,0 +1,48 @@
+{
+  "name": "@invitecove/event-calendar-maps-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency RFC 5545 .ics calendar generator, Google Calendar link builder, and international Google Maps / Apple Maps clipboard & URL parser.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./maps": {
+      "types": "./src/maps.d.ts",
+      "import": "./src/maps.mjs"
+    },
+    "./calendar": {
+      "types": "./src/calendar.d.ts",
+      "import": "./src/calendar.mjs"
+    }
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/kit.test.mjs"
+  },
+  "keywords": [
+    "ics",
+    "icalendar",
+    "rfc5545",
+    "google-calendar",
+    "google-maps-parser",
+    "apple-maps",
+    "event-schedule",
+    "rsvp",
+    "cloudflare-workers",
+    "zero-dependency"
+  ],
+  "homepage": "https://invitecove.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/invitecove/event-calendar-maps-kit.git"
+  },
+  "license": "MIT"
+}
